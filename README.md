@@ -1,4 +1,4 @@
-# Lakshmi Likhitha Maridi â€” Portfolio
+# Lakshmi Likhitha Maridi - Portfolio
 
 Live site: https://lakshmilikhithaMaridi.github.io/
 
