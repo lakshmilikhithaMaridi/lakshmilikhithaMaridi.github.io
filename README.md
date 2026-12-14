@@ -2,11 +2,11 @@
 
 Live site: https://lakshmilikhithaMaridi.github.io/
 
-A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScript. The page uses a locally stored portrait and can display public GitHub repositories when the GitHub API is reachable.
+A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScript. The page uses a locally stored, cropped portrait and links to learning achievements shared on LinkedIn.
 
 ## Preview locally
 
-Open `index.html` in a browser. Project cards load from the public GitHub API, so the repository list needs an internet connection; the rest of the page works without it.
+Open `index.html` in a browser. The page does not require a build step.
 
 ## GitHub Pages
 
@@ -16,5 +16,5 @@ The site links to LinkedIn and GitHub. It does not display an email address, sin
 
 ## Personalize
 
-Edit `index.html` to update the introduction and social links. The photo is at `assets/lakshmi-likhitha.jpg`. Projects are currently fetched from the GitHub account named in `script.js`.
+Edit `index.html` to update the introduction, social links, and LinkedIn highlights. The photo is at `assets/lakshmi-likhitha.jpg`.
 
