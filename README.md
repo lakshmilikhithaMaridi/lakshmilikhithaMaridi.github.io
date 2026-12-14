@@ -2,7 +2,7 @@
 
 Live site: https://lakshmilikhithaMaridi.github.io/
 
-A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScript. The page uses a locally stored, cropped portrait and links to learning achievements shared on LinkedIn.
+A clean, responsive personal portfolio built with plain HTML, CSS, and JavaScript. It includes resume projects, internship experience, technical and professional skills, LinkedIn learning achievements, and a locally stored, cropped portrait.
 
 ## Preview locally
 
@@ -16,5 +16,5 @@ The site links to LinkedIn and GitHub. It does not display an email address, sin
 
 ## Personalize
 
-Edit `index.html` to update the introduction, social links, and LinkedIn highlights. The photo is at `assets/lakshmi-likhitha.jpg`.
+Edit `index.html` to update the introduction, projects, internships, skills, social links, and LinkedIn highlights. The photo is at `assets/lakshmi-likhitha.jpg`.
 
