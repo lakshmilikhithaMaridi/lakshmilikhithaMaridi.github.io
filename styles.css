@@ -12,3 +12,6 @@
 .project-video-link{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:var(--green);text-decoration:none}.project-video-link:hover{text-decoration:underline}
 
 .project-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}.project-links .project-video-link{margin-top:0}
+
+/* Keep both underwater project destinations as compact corner arrows */
+.project-card-actions{display:contents}.project-card-actions .project-arrow{top:25px;right:25px}.project-card-actions .project-arrow-second{right:54px}
