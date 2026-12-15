@@ -8,3 +8,5 @@
 
 /* Recent project marker */
 .project-recent{border-color:#b8cbbd;background:#f1f4ee}.recent-badge{position:absolute;top:24px;right:52px;padding:6px 9px;border-radius:20px;background:#416b59;color:#fff;font-size:8px;font-weight:700;letter-spacing:.1em}
+
+.project-video-link{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:var(--green);text-decoration:none}.project-video-link:hover{text-decoration:underline}
